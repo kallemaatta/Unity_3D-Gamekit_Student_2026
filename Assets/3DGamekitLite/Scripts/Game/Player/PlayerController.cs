@@ -26,6 +26,7 @@ namespace Gamekit3D
         public MeleeWeapon meleeWeapon;                  // Reference used to (de)activate the staff when attacking. 
         public GameObject footstepSource;                // Reference to GameObjects which can be used to play audio from, needs to be assigned in the Inspector
         public GameObject voiceSource;
+        public EllenAudio ellenAudio;
 
 
         protected AnimatorStateInfo m_CurrentStateInfo;    // Information about the base layer of the animator cached.
@@ -132,6 +133,7 @@ namespace Gamekit3D
             m_Input = GetComponent<PlayerInput>();
             m_Animator = GetComponent<Animator>();
             m_CharCtrl = GetComponent<CharacterController>();
+            ellenAudio = GetComponent<EllenAudio>();
 
             meleeWeapon.SetOwner(gameObject);
 
@@ -415,7 +417,7 @@ namespace Gamekit3D
 
             if (m_IsGrounded && !m_PreviouslyGrounded)
             {
-
+                
             }
 
             if (!m_IsGrounded && m_PreviouslyGrounded && m_VerticalSpeed > 0f)
@@ -525,6 +527,7 @@ namespace Gamekit3D
         {
             meleeWeapon.BeginAttack(throwing != 0);
             m_InAttack = true;
+            ellenAudio.MeleeAttackPlay(throwing, meleeWeapon.attackAudio);
         }
 
         // This is called by an animation event when Ellen finishes swinging her staff.

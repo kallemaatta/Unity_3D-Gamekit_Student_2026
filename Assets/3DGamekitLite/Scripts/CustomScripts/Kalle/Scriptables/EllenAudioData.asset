@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2cda0bae9e677a4493f79e7e5796ebd, type: 3}
+  m_Name: EllenAudioData
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterAudioData
+  footstepEvent:
+    Guid:
+      Data1: -1178834708
+      Data2: 1266797633
+      Data3: 1758178236
+      Data4: 9568015
+    Path: event:/Avatar/Ava_Run
+  jumpEvent:
+    Guid:
+      Data1: -123004923
+      Data2: 1133989527
+      Data3: -1936910917
+      Data4: 2025379368
+    Path: event:/Avatar/Ava_Jump
+  landEvent:
+    Guid:
+      Data1: 1243372531
+      Data2: 1127805893
+      Data3: 698809242
+      Data4: 883433333
+    Path: event:/Avatar/Ava_Land
+  meleeEvent:
+    Guid:
+      Data1: 1382045951
+      Data2: 1105979258
+      Data3: 1984497336
+      Data4: 1870525769
+    Path: event:/Avatar/Ava_Melee_Attack
+  rangedEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  damageEvent:
+    Guid:
+      Data1: 542064284
+      Data2: 1203502849
+      Data3: 343719566
+      Data4: -162128792
+    Path: event:/Avatar/Ava_Take_Damage
