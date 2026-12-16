@@ -537,6 +537,11 @@ namespace Gamekit3D
             m_InAttack = false;
         }
 
+        public void FootstepPlay()
+        {
+            ellenAudio.FootstepAudioPlay(footstepSource);
+        }
+        
         // This is called by Checkpoints to make sure Ellen respawns correctly.
         public void SetCheckpoint(Checkpoint checkpoint)
         {
