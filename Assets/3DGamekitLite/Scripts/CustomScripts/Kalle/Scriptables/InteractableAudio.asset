@@ -40,3 +40,17 @@ MonoBehaviour:
       Data3: 1659568032
       Data4: -73267915
     Path: event:/Interactables/Int_Door
+  keyAudio:
+    Guid:
+      Data1: -2129406976
+      Data2: 1340993262
+      Data3: -633654601
+      Data4: 528183659
+    Path: event:/Interactables/Int_Key_Pickup
+  pressurePadAudio:
+    Guid:
+      Data1: 812839427
+      Data2: 1182600855
+      Data3: 1612181127
+      Data4: 361628821
+    Path: event:/Interactables/Int_Pressure_Pad

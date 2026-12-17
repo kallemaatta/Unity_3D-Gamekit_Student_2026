@@ -6,7 +6,7 @@ using FMODUnity;
 public class InteractableAudio : ScriptableObject
 {
     //Declares a EventReference that holds a reference to our specific event
-    [SerializeField] private EventReference pickupHealthAudio, boxDestroyAudio, switchAudio, doorAudio;
+    [SerializeField] private EventReference pickupHealthAudio, boxDestroyAudio, switchAudio, doorAudio, keyAudio, pressurePadAudio;
     
     public void PickUpHealthPlay()
     {
@@ -21,6 +21,16 @@ public class InteractableAudio : ScriptableObject
     public void SwitchPlay(Transform objectTransform)
     {
         RuntimeManager.PlayOneShot(switchAudio, objectTransform.position);
+    }
+
+    public void KeyPickupPlay(Transform objectTransform)
+    {
+        RuntimeManager.PlayOneShot(keyAudio, objectTransform.position);
+    }
+
+    public void PressurePadPlay(Transform objectTransform)
+    {
+        RuntimeManager.PlayOneShot(pressurePadAudio, objectTransform.position);
     }
 
     public EventInstance DoorOpen(EventInstance eventInstance, GameObject obj)
