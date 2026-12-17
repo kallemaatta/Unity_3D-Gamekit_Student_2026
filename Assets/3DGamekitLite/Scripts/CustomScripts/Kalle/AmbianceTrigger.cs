@@ -3,28 +3,44 @@ using UnityEngine;
 using FMOD.Studio;
 using FMODUnity;
 using Gamekit3D.GameCommands;
+using UnityEditor;
 
 public class AmbianceTrigger : MonoBehaviour
 {
-
-    public AmbianceType enterAmbiance;
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    public enum Action
     {
-        
+        Play,
+        Stop
+    }
+    
+    [System.Serializable]
+    public struct AmbianceSettings
+    {
+        public AmbianceType ambType;
+        public Action action;
     }
 
-    // Update is called once per frame
-    void Update()
-    {
-        
-    }
+    public AmbianceSettings[] triggerEnterSettings;
 
     private void OnTriggerEnter(Collider other)
     {
         if (other.CompareTag("Player"))
         {
-            AmbianceManager.Instance.PlayAmbiance(enterAmbiance);
+            foreach (AmbianceSettings i in triggerEnterSettings)
+            {
+                switch (i.action)
+                {
+                    case Action.Play:
+                        AmbianceManager.Instance.PlayAudio(i.ambType);
+                        break;
+                    case Action.Stop:
+                        AmbianceManager.Instance.StopAudio(i.ambType);
+                        break;
+                }
+            }
         }
     }
 }
+
+
+    

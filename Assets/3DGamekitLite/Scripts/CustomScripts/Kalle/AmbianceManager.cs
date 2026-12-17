@@ -5,12 +5,19 @@ using FMODUnity;
 
 public enum AmbianceType
 {
-    None, Jungle, Cave
+    None, Jungle, Cave, Weather
 }
+
 public class AmbianceManager : MonoBehaviour
 
 {
     public static AmbianceManager Instance { get; private set; }
+
+    [Header("Ambiance Emitter")] 
+    [SerializeField] private StudioEventEmitter ambianceOutsideEmitter;
+    [SerializeField] private StudioEventEmitter ambianceInsideEmitter;
+    [SerializeField] private StudioEventEmitter ambianceWeatherEmitter;
+    [SerializeField] private StudioEventEmitter emitter;
 
     public AmbianceType currentAmbiance = AmbianceType.None;
 
@@ -24,24 +31,41 @@ public class AmbianceManager : MonoBehaviour
         {
             Instance = this;
         }
+
         DontDestroyOnLoad(this);
     }
 
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private void Update()
     {
-        
+        transform.position = GameObject.FindWithTag("Player").transform.position;
     }
 
-    // Update is called once per frame
-    void Update()
+    private void GetAmbiance(AmbianceType ambType)
     {
-        
+        switch (ambType)
+        {
+            case AmbianceType.Jungle:
+                emitter = ambianceOutsideEmitter;
+                break;
+            case AmbianceType.Cave:
+                emitter = ambianceInsideEmitter;
+                break;
+        }
     }
 
-    public void PlayAmbiance(AmbianceType ambType)
+    public void PlayAudio(AmbianceType ambType)
     {
-        currentAmbiance = ambType;
-        Debug.Log("Current ambiance is:");
+        GetAmbiance(ambType);
+        if (!emitter.IsActive)
+            emitter.Play();
+        else
+            emitter.Stop();
+        }
+
+    public void StopAudio(AmbianceType ambType)
+    {
+        Debug.Log("Stop: " + ambType);
     }
-}
+    }
+
+
