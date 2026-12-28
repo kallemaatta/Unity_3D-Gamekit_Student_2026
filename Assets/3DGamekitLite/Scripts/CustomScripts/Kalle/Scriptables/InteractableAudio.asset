@@ -54,3 +54,10 @@ MonoBehaviour:
       Data3: 1612181127
       Data4: 361628821
     Path: event:/Interactables/Int_Pressure_Pad
+  acidSplashAudio:
+    Guid:
+      Data1: -1094260142
+      Data2: 1223616092
+      Data3: -1834844490
+      Data4: 2068018407
+    Path: event:/Enviroment/Amb_Pool_Splash

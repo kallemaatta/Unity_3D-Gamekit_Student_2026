@@ -9,6 +9,7 @@ namespace Gamekit3D
     public class DeathVolume : MonoBehaviour
     {
         public GameObject audioObject;
+        public InteractableAudio interactableAudio;
 
         void OnTriggerEnter(Collider other)
         {
@@ -20,6 +21,7 @@ namespace Gamekit3D
             if (audioObject != null)
             {
                 audioObject.transform.position = other.transform.position;
+                interactableAudio.AcidSplash(audioObject.transform);
             }
             
             //Checks if the GameObject is an enemy and kills it!

@@ -6,7 +6,7 @@ using FMODUnity;
 public class InteractableAudio : ScriptableObject
 {
     //Declares a EventReference that holds a reference to our specific event
-    [SerializeField] private EventReference pickupHealthAudio, boxDestroyAudio, switchAudio, doorAudio, keyAudio, pressurePadAudio;
+    [SerializeField] private EventReference pickupHealthAudio, boxDestroyAudio, switchAudio, doorAudio, keyAudio, pressurePadAudio, acidSplashAudio;
     
     public void PickUpHealthPlay()
     {
@@ -46,5 +46,10 @@ public class InteractableAudio : ScriptableObject
     {
         eventInstance.keyOff();
         eventInstance.release();
+    }
+
+    public void AcidSplash(Transform objectTransform)
+    {
+        RuntimeManager.PlayOneShot(acidSplashAudio, objectTransform.position);
     }
 }
