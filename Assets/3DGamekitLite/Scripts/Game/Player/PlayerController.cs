@@ -278,6 +278,8 @@ namespace Gamekit3D
                     m_VerticalSpeed = jumpSpeed;
                     m_IsGrounded = false;
                     m_ReadyToJump = false;
+                    
+                    ellenAudio.JumpAudioPlay();
                 }
             }
             else
@@ -417,7 +419,8 @@ namespace Gamekit3D
 
             if (m_IsGrounded && !m_PreviouslyGrounded)
             {
-                
+                Debug.Log("Landing");
+                ellenAudio.LandAudioPlay();
             }
 
             if (!m_IsGrounded && m_PreviouslyGrounded && m_VerticalSpeed > 0f)

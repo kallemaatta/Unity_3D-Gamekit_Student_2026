@@ -69,6 +69,17 @@ public class EllenAudio : MonoBehaviour
             Debug.DrawRay(footObj.transform.position, Vector3.down * 1, Color.red, 1f);
         }
     }
+
+    public void JumpAudioPlay()
+    {
+        RuntimeManager.PlayOneShot(ellenAudioData.jumpEvent);
+    }
+
+    public void LandAudioPlay()
+    {
+        RuntimeManager.PlayOneShot(ellenAudioData.jumpEvent); 
+    }
+    
     
     
 }

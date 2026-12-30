@@ -42,11 +42,11 @@ MonoBehaviour:
     Path: event:/Avatar/Ava_Melee_Attack
   rangedEvent:
     Guid:
-      Data1: 0
-      Data2: 0
-      Data3: 0
-      Data4: 0
-    Path: 
+      Data1: 1243372531
+      Data2: 1127805893
+      Data3: 698809242
+      Data4: 883433333
+    Path: event:/Avatar/Ava_Land
   damageEvent:
     Guid:
       Data1: 542064284
