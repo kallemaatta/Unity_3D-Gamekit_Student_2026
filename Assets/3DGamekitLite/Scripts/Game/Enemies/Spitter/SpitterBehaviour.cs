@@ -4,6 +4,8 @@ using Gamekit3D.Message;
 using UnityEditor;
 using UnityEngine;
 using UnityEngine.AI;
+using FMOD.Studio;
+using FMODUnity;
 #if UNITY_EDITOR
 using MessageType = UnityEditor.MessageType;
 #endif
@@ -27,7 +29,8 @@ namespace Gamekit3D
         public float fleeingDistance = 3.0f;
         public RangeWeapon rangeWeapon;
 
-        [Header("Audio")]
+        [Header("Audio")] 
+        public EventReference spitAudio;
         public GameObject attackSource;
         public GameObject frontStepSource;
         public GameObject backStepSource;
@@ -130,6 +133,15 @@ namespace Gamekit3D
             m_Controller.animator.SetTrigger(hashAttack);
         }
 
+        public void AttackAudioPlay()
+        {
+            RuntimeManager.PlayOneShot(
+                spitAudio,
+                transform.position
+            );
+            Debug.Log("PlaySpit");
+        }
+        
         public void RememberTargetPosition()
         {
             if (m_Target == null)

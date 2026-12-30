@@ -1,5 +1,7 @@
 ﻿using Gamekit3D.Message;
 using UnityEngine;
+using FMODUnity;
+using FMOD.Studio;
 
 namespace Gamekit3D
 {
@@ -33,7 +35,8 @@ namespace Gamekit3D
         [Tooltip("Time in seconde before the Chomper stop pursuing the player when the player is out of sight")]
         public float timeToStopPursuit;
 
-        [Header("Audio")]
+        [Header("Audio")] 
+        public EventReference biteAudio;
         public GameObject attackSource;
         public GameObject hitSource;
         public GameObject frontStepSource;
@@ -191,6 +194,14 @@ namespace Gamekit3D
             StopPursuit();
             m_Controller.SetTarget(originalPosition);
             m_Controller.SetFollowNavmeshAgent(true);
+        }
+
+        public void AttackAudioPlay()
+        {
+            RuntimeManager.PlayOneShot(
+                biteAudio,
+                transform.position
+            );
         }
 
         public void TriggerAttack()

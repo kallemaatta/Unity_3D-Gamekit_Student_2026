@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2cda0bae9e677a4493f79e7e5796ebd, type: 3}
+  m_Name: GrenadierAudioData
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterAudioData
+  footstepEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  jumpEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  landEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  meleeEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  rangedEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  damageEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  walkEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  deathEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  spitEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  biteEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  grenadeEvent:
+    Guid:
+      Data1: 915329996
+      Data2: 1227164185
+      Data3: 1780077706
+      Data4: 634362833
+    Path: event:/Enemy/GUN_Grenade_Attack
+  punchEvent:
+    Guid:
+      Data1: -2059446437
+      Data2: 1192120215
+      Data3: -477134949
+      Data4: 295466362
+    Path: event:/Enemy/GUN_Punch_Attack
+  lightningEvent:
+    Guid:
+      Data1: -1639198264
+      Data2: 1267306352
+      Data3: -535600249
+      Data4: 730045898
+    Path: event:/Enemy/GUN_Lighting_Shield
+  grenadierDamageEvent:
+    Guid:
+      Data1: -1264223870
+      Data2: 1246449852
+      Data3: 1982085794
+      Data4: 2130796285
+    Path: event:/Enemy/GUN_Take_Damage
+  grenadierWalkEvent:
+    Guid:
+      Data1: -1912421823
+      Data2: 1244994727
+      Data3: -604059206
+      Data4: 1486486413
+    Path: event:/Enemy/GUN_Walk
+  grenadierDeathEvent:
+    Guid:
+      Data1: 1868967098
+      Data2: 1327581347
+      Data3: -909017161
+      Data4: 293861276
+    Path: event:/Enemy/GUN_Die

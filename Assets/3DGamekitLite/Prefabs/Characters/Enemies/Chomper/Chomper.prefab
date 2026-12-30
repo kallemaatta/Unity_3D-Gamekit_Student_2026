@@ -2906,6 +2906,13 @@ MonoBehaviour:
       serializedVersion: 2
       m_Bits: 2147483648
   timeToStopPursuit: 3
+  biteAudio:
+    Guid:
+      Data1: -1919172038
+      Data2: 1216477323
+      Data3: -1828317311
+      Data4: 716747826
+    Path: event:/Enemy/ENMY_Bite_Attack
   attackSource: {fileID: 1170258839992972}
   hitSource: {fileID: 1286976262386736}
   frontStepSource: {fileID: 0}

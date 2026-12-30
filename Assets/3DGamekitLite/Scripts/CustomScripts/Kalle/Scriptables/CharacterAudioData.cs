@@ -16,4 +16,18 @@ public class CharacterAudioData : ScriptableObject
 
     [Header("Damage sounds")] 
     public EventReference damageEvent;
+
+    [Header("Enemy sounds")] 
+    public EventReference walkEvent;
+    public EventReference deathEvent;
+    public EventReference spitEvent;
+    public EventReference biteEvent;
+
+    [Header("Grenadier sounds")] 
+    public EventReference grenadeEvent;
+    public EventReference punchEvent;
+    public EventReference lightningEvent;
+    public EventReference grenadierDamageEvent;
+    public EventReference grenadierWalkEvent;
+    public EventReference grenadierDeathEvent;
 }

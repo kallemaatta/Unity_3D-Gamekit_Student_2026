@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2cda0bae9e677a4493f79e7e5796ebd, type: 3}
+  m_Name: EnemyAudioData
+  m_EditorClassIdentifier: Assembly-CSharp::CharacterAudioData
+  footstepEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  jumpEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  landEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  meleeEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  rangedEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  damageEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  walkEvent:
+    Guid:
+      Data1: 1936074124
+      Data2: 1078886477
+      Data3: 1646664628
+      Data4: 1521669784
+    Path: event:/Enemy/ENMY_Walk
+  deathEvent:
+    Guid:
+      Data1: 644884419
+      Data2: 1128691820
+      Data3: 710061199
+      Data4: 699545897
+    Path: event:/Enemy/ENMY_Die
+  spitEvent:
+    Guid:
+      Data1: 958870412
+      Data2: 1230350438
+      Data3: -1457197677
+      Data4: -886168814
+    Path: event:/Enemy/ENMY_Spit_Attack
+  biteEvent:
+    Guid:
+      Data1: -1919172038
+      Data2: 1216477323
+      Data3: -1828317311
+      Data4: 716747826
+    Path: event:/Enemy/ENMY_Bite_Attack
+  grenadeEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  punchEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  lightningEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  grenadierDamageEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  grenadierWalkEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  grenadierDeathEvent:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 

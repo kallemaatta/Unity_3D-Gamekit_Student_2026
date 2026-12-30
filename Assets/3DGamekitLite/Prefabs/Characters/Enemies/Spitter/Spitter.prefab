@@ -2057,6 +2057,13 @@ MonoBehaviour:
       m_Bits: 3221225472
   fleeingDistance: 6
   rangeWeapon: {fileID: 114662184025807022}
+  spitAttack:
+    Guid:
+      Data1: 958870412
+      Data2: 1230350438
+      Data3: -1457197677
+      Data4: -886168814
+    Path: event:/Enemy/ENMY_Spit_Attack
   attackSource: {fileID: 1182776694239606}
   frontStepSource: {fileID: 1464353425581764}
   backStepSource: {fileID: 1532135836453988}
