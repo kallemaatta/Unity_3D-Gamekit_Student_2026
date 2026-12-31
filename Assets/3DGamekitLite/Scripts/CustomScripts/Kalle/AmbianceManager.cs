@@ -66,6 +66,25 @@ public class AmbianceManager : MonoBehaviour
     {
         Debug.Log("Stop: " + ambType);
     }
+
+    public void PlayAmbiance(AmbianceType ambType)
+    {
+        StudioEventEmitter previousEmitter = emitter;
+        GetAmbiance(ambType);
+        if (previousEmitter == emitter)
+        {
+            return;
+        }
+
+        if (previousEmitter != null)
+        {
+            previousEmitter.Stop();
+        }
+
+        emitter.Play();
+    }
+    
+    
     }
 
 
