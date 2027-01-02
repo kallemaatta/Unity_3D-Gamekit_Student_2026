@@ -635,6 +635,7 @@ namespace Gamekit3D
         {
             // Set the Hurt parameter of the animator.
             m_Animator.SetTrigger(m_HashHurt);
+            ellenAudio.DamageAudioPlay();
 
             // Find the direction of the damage.
             Vector3 forward = damageMessage.damageSource - transform.position;

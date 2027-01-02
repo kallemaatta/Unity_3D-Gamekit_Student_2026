@@ -79,6 +79,11 @@ public class EllenAudio : MonoBehaviour
     {
         RuntimeManager.PlayOneShot(ellenAudioData.landEvent, transform.position); 
     }
+
+    public void DamageAudioPlay()
+    {
+        RuntimeManager.PlayOneShot(ellenAudioData.damageEvent, transform.position);
+    }
     
     
     
