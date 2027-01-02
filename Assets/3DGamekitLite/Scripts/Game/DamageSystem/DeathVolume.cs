@@ -13,23 +13,34 @@ namespace Gamekit3D
 
         void OnTriggerEnter(Collider other)
         {
-            var pc = other.GetComponent<PlayerController>();
-            if (pc != null)
+            GameObject player = GameObject.FindGameObjectWithTag("Player");
+
+            if (player != null && other.transform.root == player.transform.root)
             {
-                pc.Die(new Damageable.DamageMessage());
-            }
-            if (audioObject != null)
-            {
-                audioObject.transform.position = other.transform.position;
-                interactableAudio.AcidSplash(audioObject.transform);
+                var pc = player.GetComponent<PlayerController>();
+
+                if (pc != null)
+                {
+                    if (audioObject != null && interactableAudio != null)
+                    {
+                        audioObject.transform.position = player.transform.position;
+                        interactableAudio.AcidSplash(audioObject.transform);
+                    }
+                    
+                    pc.Die(new Damageable.DamageMessage());
+                }
             }
             
-            //Checks if the GameObject is an enemy and kills it!
             if (other.gameObject.layer == LayerMask.NameToLayer("Enemy"))
             {
                 Debug.Log("Entered deathvolume: " + other.name);
+
                 var dam = other.GetComponent<Damageable>();
-                dam.OnDeath.Invoke();
+
+                if (dam != null)
+                {
+                    dam.OnDeath.Invoke();
+                }
             }
         }
 
@@ -37,10 +48,11 @@ namespace Gamekit3D
         {
             if (LayerMask.LayerToName(gameObject.layer) == "Default")
                 gameObject.layer = LayerMask.NameToLayer("Environment");
+
             var c = GetComponent<Collider>();
+
             if (c != null)
                 c.isTrigger = true;
         }
-
     }
 }
