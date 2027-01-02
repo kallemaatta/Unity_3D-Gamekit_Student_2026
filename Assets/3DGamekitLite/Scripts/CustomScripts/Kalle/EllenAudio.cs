@@ -72,12 +72,12 @@ public class EllenAudio : MonoBehaviour
 
     public void JumpAudioPlay()
     {
-        RuntimeManager.PlayOneShot(ellenAudioData.jumpEvent);
+        RuntimeManager.PlayOneShot(ellenAudioData.jumpEvent, transform.position);
     }
 
     public void LandAudioPlay()
     {
-        RuntimeManager.PlayOneShot(ellenAudioData.jumpEvent); 
+        RuntimeManager.PlayOneShot(ellenAudioData.landEvent, transform.position); 
     }
     
     
